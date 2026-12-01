@@ -11,9 +11,8 @@ CONFIG_FILE = PROJECT_ROOT / ".fc27-editor.json"
 #: Previous config filename, still read so an existing install keeps its last save.
 LEGACY_CONFIG_FILE = PROJECT_ROOT / ".fc26-editor.json"
 
-#: Game folders searched for Squads saves.  FC27 is the target; the FC26 folder
-#: is kept as a compatibility fallback for installs that still use the old name.
-GAME_DIRS = ("EA SPORTS FC 27", "EA SPORTS FC 26")
+# Search FC27 settings automatically. Files in other locations can be opened by path.
+GAME_DIRS = ("EA SPORTS FC 27",)
 
 
 def save_dirs() -> list[Path]:
